@@ -4,6 +4,7 @@
 
 | 想做什么 | 从这里开始 |
 | --- | --- |
+| 双人 LIVE 静态原画 | [《アイデンティティ》参考顺序与修订示例](<prompts/live-duo.md>) · [五图起稿模板](<prompts/tasks/identity103_still_v01.txt>)；不替换 DB 默认配置 |
 | Dream Believers 原画（默认 Fes v2） | [操作手册](<tools/keyart_v1/README.md>) · [Fes 片段取帧](<tools/fes_part.py>) · [现场版配置](<profiles/gpt_image_fes_v2.json>) · [模板](<prompts/tasks/live_fes_v02.txt>) |
 | GPT Image 请求锁 | [原画 CLI](<tools/keyart.py>) · [DSH 会话拦截器](<plugins/dsh-image-lock/README.md>)，旧双人版需显式选 v1 |
 | B03 画风试片 | [H3 条件准备](<tools/h3_fes.py>) · [原速合成](<tools/finish_fes.py>) · [工作流约定](<workflows/README.md>)，不触发线上任务 |

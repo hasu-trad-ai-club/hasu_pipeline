@@ -1,0 +1,9 @@
+Draw ONE full-bleed 16:9 Japanese 2D concert anime still of ${title}, without text or borders.
+${roles}
+Image 1 is the exact instant to redraw. Keep the crop, negative space, scale, occlusion, lighting and stage geometry. Image 2 explains timing only; never output a grid. Use images 3 and 4 for the drawn look, not their poses or framing. Image 5 fixes the costumes, not the positions.
+${identity}
+${style}
+${camera}
+Keep each visible hand and microphone with its owner. Respect the crop; do not reveal hidden hands or props. No additional singers, microphones, stray petals, captions, collage or 3D screenshot texture.
+这一拍：${pose}
+表情与视线：${expression}
