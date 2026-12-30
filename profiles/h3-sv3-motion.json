@@ -1,0 +1,45 @@
+{
+  "id": "h3-sv3-motion/1",
+  "template": "../workflows/h3-sv3-motion.api.json",
+  "model": "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+  "text_encoder": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+  "video_vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+  "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "strength": 1.0,
+  "sampler": "res_multistep",
+  "scheduler": "simple",
+  "steps": 4,
+  "size": [
+    1024,
+    576
+  ],
+  "fps": [
+    24,
+    1
+  ],
+  "reference_images": 2,
+  "reference_video": 1,
+  "timed_image_guides": 0,
+  "refine": {
+    "upscaler": "minimax_h3_latent_upscaler_3d_v1_bf16.safetensors",
+    "size": [
+      1536,
+      864
+    ],
+    "sigmas": [
+      0.28,
+      0.13,
+      0.0
+    ]
+  },
+  "pcm": {
+    "rate": 48000,
+    "channels": 2,
+    "bits": 16
+  },
+  "sha256": {
+    "model": "3aa181e678330a715906865a68e6189fcc1202498092e9b98fe2e7eec095230c",
+    "upscaler": "4f57821f5837f32f7142b67d815606dbd7550f194e5c769f7d6c3f83b146a5e6"
+  }
+}
